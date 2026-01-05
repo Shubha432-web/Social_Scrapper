@@ -1,4 +1,4 @@
-import type { ProductDashboardData, Verbatim, ThemeCluster, FeatureRecommendation, NPSData } from '../types';
+import type { ProductDashboardData, Verbatim, ThemeCluster, FeatureRecommendation } from '../types';
 
 const now = new Date();
 const weekAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
@@ -553,31 +553,9 @@ const outlookRecommendations: FeatureRecommendation[] = [
   }
 ];
 
-// NPS Data
-const teamsNPS: NPSData = {
-  score: -12,
-  promoters: 289,
-  passives: 267,
-  detractors: 450,
-  totalResponses: 1006,
-  trend: 'down',
-  previousScore: -8
-};
-
-const outlookNPS: NPSData = {
-  score: -28,
-  promoters: 234,
-  passives: 298,
-  detractors: 836,
-  totalResponses: 1368,
-  trend: 'down',
-  previousScore: -22
-};
-
 // Complete Dashboard Data
 export const teamsDashboardData: ProductDashboardData = {
   product: 'Teams Search',
-  nps: teamsNPS,
   themeClusters: teamsThemeClusters,
   recommendations: teamsRecommendations,
   totalFeedback: 1006,
@@ -589,7 +567,6 @@ export const teamsDashboardData: ProductDashboardData = {
 
 export const outlookDashboardData: ProductDashboardData = {
   product: 'Outlook Search',
-  nps: outlookNPS,
   themeClusters: outlookThemeClusters,
   recommendations: outlookRecommendations,
   totalFeedback: 1368,
