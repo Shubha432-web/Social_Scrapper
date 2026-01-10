@@ -1,7 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Calendar } from 'lucide-react';
 import { format, subDays } from 'date-fns';
-import { NPSCard } from './NPSCard';
 import { ThemeClusters } from './ThemeClusters';
 import { Verbatims } from './Verbatims';
 import { FeatureRecommendations } from './FeatureRecommendations';
@@ -169,14 +168,9 @@ export const Dashboard: React.FC<DashboardProps> = ({ data, allData = [] }) => {
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
         {activeTab === 'overview' && (
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {/* NPS Card */}
-            <div className="lg:col-span-1">
-              <NPSCard data={currentData.nps} />
-            </div>
-
+          <div className="grid grid-cols-1 gap-6">
             {/* Theme Clusters */}
-            <div className="lg:col-span-2">
+            <div>
               <ThemeClusters
                 clusters={currentData.themeClusters}
                 onThemeClick={(theme) => {

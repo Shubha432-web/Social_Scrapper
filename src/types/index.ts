@@ -33,16 +33,6 @@ export interface ThemeCluster {
   trendPercentage: number;
 }
 
-export interface NPSData {
-  score: number; // -100 to 100
-  promoters: number;
-  passives: number;
-  detractors: number;
-  totalResponses: number;
-  trend: 'up' | 'down' | 'stable';
-  previousScore?: number;
-}
-
 export interface FeatureRecommendation {
   id: string;
   title: string;
@@ -65,7 +55,6 @@ export interface DashboardFilters {
 
 export interface ProductDashboardData {
   product: Product;
-  nps: NPSData;
   themeClusters: ThemeCluster[];
   recommendations: FeatureRecommendation[];
   totalFeedback: number;
